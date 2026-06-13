@@ -1,0 +1,63 @@
+.topbutton{
+    width: 40px;
+    height: 25px;
+    border-radius: 25px;
+    border: 0 solid;
+    background-color: hsl(238, 63%, 64%);
+    font-size: 20px;
+}
+
+.basic{
+    background-color: white;
+    height: 320px;
+    width: 230px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.choices{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.master{
+    background-color: white;
+    height: 320px;
+    width: 230px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.b{
+    background: linear-gradient(hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    height: 30px;
+    width: 150px;
+    border: 0 solid;
+    color: white;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.whitebutton{
+    border: 0 solid;
+    border-radius: 10px;
+    height: 30px;
+    width: 150px;
+    border: 0 solid;
+    color: hsl(232, 13%, 33%);
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.pro{
+    background: linear-gradient(hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    height: 320px;
+    width: 230px;
+    text-align: center;
+    border-radius: 10px;
+    padding: 30px;
+}
